@@ -16,6 +16,7 @@
 * ### Feature Branching
    When creating a new feature/screen/etc, make a branch for that feature/screen/etc
 
-* ## Pull request
+
+* ### Pull request
    Pull requests to main must be approved by atleast one other person
 
